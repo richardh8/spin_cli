@@ -1,0 +1,27 @@
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spin-cli"
+version = "0.1.0"
+description = "A CLI to manage infrastructure using natural language, powered by Gemini."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "boto3",
+    "google-generativeai",
+]
+
+[project.scripts]
+spin = "spin_cli.main:cli"
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+    "pytest-mock",
+]
+
+[tool.setuptools]
+packages = ["spin_cli"]

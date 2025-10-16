@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+spin_cli/__init__.py
+spin_cli/main.py
+spin_cli/tools.py
+spin_cli.egg-info/PKG-INFO
+spin_cli.egg-info/SOURCES.txt
+spin_cli.egg-info/dependency_links.txt
+spin_cli.egg-info/entry_points.txt
+spin_cli.egg-info/requires.txt
+spin_cli.egg-info/top_level.txt
+tests/test_tools.py
